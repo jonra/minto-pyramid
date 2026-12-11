@@ -1,0 +1,16 @@
+{
+  "name": "minto-pyramid",
+  "owner": {
+    "name": "Jon Rasmussen"
+  },
+  "metadata": {
+    "description": "The Minto Pyramid Principle as a Claude skill for business writing."
+  },
+  "plugins": [
+    {
+      "name": "minto-pyramid",
+      "source": "./",
+      "description": "Write and review business writing with the Minto Pyramid Principle: answer first, grouped points, evidence, a clear ask."
+    }
+  ]
+}

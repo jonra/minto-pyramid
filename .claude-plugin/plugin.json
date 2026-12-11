@@ -1,0 +1,10 @@
+{
+  "name": "minto-pyramid",
+  "version": "1.0.0",
+  "description": "Structure business writing using the Minto Pyramid Principle — answer first, then supporting points, then evidence. Use when drafting or reviewing emails, Slack messages, status updates, memos, executive summaries, recommendations, or approval requests.",
+  "author": { "name": "Jon Rasmussen" },
+  "homepage": "https://github.com/jonra/minto-pyramid",
+  "repository": "https://github.com/jonra/minto-pyramid",
+  "license": "MIT",
+  "keywords": ["writing", "business-writing", "minto", "pyramid-principle", "communication"]
+}
